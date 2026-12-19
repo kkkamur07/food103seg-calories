@@ -6,6 +6,8 @@ build-backend = "setuptools.build_meta"
 name = "segmentation"
 version = "0.1.0"
 description = "Food segmentation application with FastAPI and Streamlit"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "markdown>=3.8.2",
